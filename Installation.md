@@ -41,7 +41,7 @@ $ pip install sensitibot-X.X.X-py3-none-any.whl
 ## Installing with Poetry
 ```
 # Clone repository
-git clone https://github.com/TFG-SensitiBot/SensitiBot.git
+$ git clone https://github.com/TFG-SensitiBot/SensitiBot.git
 
 # Navigate to repository´s directory
 $ cd SensitiBot
