@@ -1,4 +1,3 @@
-# Installation
 Below are the supported methods of installation.
 
 ## Installing with Pip
