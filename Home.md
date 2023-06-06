@@ -6,7 +6,7 @@ SensitiBot is a Python bot that detects data leaks on public repositories.
 It was conceived as a project for the Software Engineering degree final project.
 
 ## Getting Started
-Install openpyxl using pip. It is advisable to do this in a Python virtualenv without system packages:
+Install sensitibot using pip. It is advisable to do this in a Python virtualenv without system packages:
 ```
 $ pip install sensitibot
 ```
